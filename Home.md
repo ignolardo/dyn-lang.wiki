@@ -1,1 +1,1 @@
-Welcome to the dyn-lang wiki!
+This is the wiki
